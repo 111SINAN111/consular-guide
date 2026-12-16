@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f5c3a">
+<title>دليل المعاملات القنصلية</title>
+<meta name="claude:search" content="دليل إرشادي غير رسمي من ثلاث خطوات لمعاملات القنصلية العراقية في إسطنبول: يختار الزائر اللغة (عربي، تركي، إنجليزي) ثم نوع المعاملة مثل الجواز والسمات والوكالات، فتظهر المستمسكات المطلوبة كقائمة تحقق والخطوات والرسوم. Unofficial step-by-step guide to Iraqi consular services in Istanbul, in Arabic, Turkish and English.">
+<style>
+  :root{
+    --green:#0f5c3a; --green-2:#17804f; --green-soft:#e9f3ee; --red:#b3262e;
+    --ink:#18201c; --muted:#5d6a64; --bg:#f3f5f4; --card:#fff; --line:#e1e7e3;
+    --amber:#fff4d6; --amber-ink:#7a5a00;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  :root{color-scheme:light}
+  html,body{margin:0}
+  body{font-family:"Segoe UI",Tahoma,"Noto Sans Arabic","Noto Sans",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px}
+  button{font:inherit;color:inherit}
+  a{color:var(--green-2)}
+  .wrap{max-width:620px;margin:0 auto}
+  .flag{display:flex;height:6px}.flag i{flex:1}.flag i:nth-child(1){background:var(--red)}.flag i:nth-child(2){background:#fff}.flag i:nth-child(3){background:#111}
+  .demo{display:inline-block;background:var(--amber);color:var(--amber-ink);font-size:12px;padding:2px 10px;border-radius:20px}
+
+  /* step 1: language */
+  #lang{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:linear-gradient(165deg,#0c4a2f,var(--green-2));color:#fff}
+  #lang .top{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:40px 22px 10px}
+  #lang .seal{width:84px;height:84px;border-radius:50%;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.35);display:grid;place-items:center;font-size:40px;margin-bottom:18px}
+  #lang .cons{font-size:15px;opacity:.92;margin:2px 0}
+  #lang h1{font-size:26px;margin:16px 0 4px;line-height:1.35}
+  #lang .sub{opacity:.85;font-size:15px}
+  #lang .pick{padding:22px 20px 34px;display:grid;gap:12px;width:100%;max-width:460px;margin:0 auto}
+  #lang .pick p{margin:0 0 4px;text-align:center;font-size:14px;opacity:.85}
+  #lang .pick button{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;color:var(--green);border:0;border-radius:16px;padding:18px 20px;font-size:20px;font-weight:700;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.15)}
+  #lang .pick button span{font-size:14px;font-weight:500;color:var(--muted)}
+  #lang .foot{text-align:center;padding:0 0 18px}
+
+  /* shared header */
+  header.bar{position:sticky;top:0;z-index:5;background:var(--green);color:#fff;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+  header.bar .row{display:flex;align-items:center;gap:10px;padding:12px 14px}
+  header.bar h2{font-size:18px;margin:0;flex:1;line-height:1.35}
+  .icon-btn{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:12px;padding:7px 12px;font-size:14px;cursor:pointer;white-space:nowrap}
+  .steps-ind{display:flex;gap:6px;padding:0 14px 12px}
+  .steps-ind i{flex:1;height:4px;border-radius:4px;background:rgba(255,255,255,.25)}
+  .steps-ind i.on{background:#fff}
+
+  /* step 2: services */
+  .intro{padding:16px 16px 4px;color:var(--muted);font-size:15px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px 24px}
+  .svc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 12px;text-align:start;cursor:pointer;display:flex;flex-direction:column;gap:6px;min-height:128px}
+  .svc:active{transform:scale(.98)}
+  .svc .ic{width:44px;height:44px;border-radius:12px;background:var(--green-soft);display:grid;place-items:center;font-size:23px}
+  .svc b{font-size:15.5px;line-height:1.35}
+  .svc span{font-size:12.5px;color:var(--muted);line-height:1.45}
+
+  /* step 3: detail */
+  .detail{padding:14px 14px 30px;display:grid;gap:12px}
+  .lead{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
+  .lead .ic{width:52px;height:52px;border-radius:14px;background:var(--green-soft);display:grid;place-items:center;font-size:27px;flex:none}
+  .lead p{margin:0;color:var(--muted);font-size:14.5px}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+  .box h3{margin:0 0 10px;font-size:17px;color:var(--green);display:flex;align-items:center;gap:8px}
+  .box h3 small{margin-inline-start:auto;font-size:13px;color:var(--muted);font-weight:500}
+  .hint{font-size:12.5px;color:var(--muted);margin:-4px 0 8px}
+  ul.check{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+  ul.check li{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:12px;cursor:pointer;user-select:none}
+  ul.check li .bx{flex:none;width:22px;height:22px;border-radius:6px;border:2px solid #b9c6bf;margin-top:2px;display:grid;place-items:center;font-size:14px;color:#fff}
+  ul.check li.on{background:var(--green-soft);border-color:#bcd9c9}
+  ul.check li.on .bx{background:var(--green-2);border-color:var(--green-2)}
+  ul.check li.on .bx::after{content:"✓"}
+  ol.num{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:n}
+  ol.num li{counter-increment:n;display:flex;gap:12px;align-items:flex-start}
+  ol.num li::before{content:counter(n);flex:none;width:28px;height:28px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-size:14px;font-weight:700;margin-top:1px}
+  table.fees{width:100%;border-collapse:collapse}
+  table.fees td{padding:10px 4px;border-bottom:1px dashed var(--line);vertical-align:top}
+  table.fees tr:last-child td{border-bottom:0}
+  table.fees td:last-child{text-align:end;font-weight:800;color:var(--green);white-space:nowrap;padding-inline-start:12px}
+  ul.dot{margin:0;padding-inline-start:20px;display:grid;gap:6px}
+  .info{background:#eef5ff;border-color:#d4e4f7}
+  details.box summary{cursor:pointer;font-weight:700;color:var(--green);font-size:17px;list-style:none;display:flex;align-items:center;gap:8px}
+  details.box summary::-webkit-details-marker{display:none}
+  details.box summary::after{content:"▾";margin-inline-start:auto;transition:transform .2s}
+  details.box[open] summary::after{transform:rotate(180deg)}
+  details.box[open] summary{margin-bottom:10px}
+  .btn{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--green);color:#fff;text-decoration:none;border-radius:14px;padding:14px;font-weight:700}
+  .forms a{display:flex;gap:10px;align-items:center;padding:10px 4px;border-bottom:1px dashed var(--line);text-decoration:none;color:var(--ink)}
+  .forms a:last-child{border-bottom:0}
+  .forms a::before{content:"📎"}
+  .src{font-size:13px;color:var(--muted);text-align:center;padding:4px 10px}
+  .src a{word-break:break-all}
+  .bottom{display:flex;gap:10px}
+  .bottom button{flex:1;background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px;cursor:pointer;font-weight:600}
+  .hidden{display:none!important}
+</style>
+</head>
+<body>
+
+<!-- Step 1: language -->
+<section id="lang">
+  <div class="flag"><i></i><i></i><i></i></div>
+  <div class="top">
+    <div class="seal">📋</div>
+    <h1>دليل المعاملات القنصلية</h1>
+    <div class="sub">Konsolosluk İşlemleri Rehberi · Consular Services Guide</div>
+    <div class="cons" style="margin-top:14px">لمعاملات القنصلية العامة لجمهورية العراق في إسطنبول</div>
+    <div class="cons">İstanbul Irak Başkonsolosluğu işlemleri için · For Iraqi consulate services in Istanbul</div>
+  </div>
+  <div class="pick">
+    <p>اختر لغتك · Dilinizi seçin · Choose your language</p>
+    <button data-l="ar">العربية <span>AR</span></button>
+    <button data-l="tr">Türkçe <span>TR</span></button>
+    <button data-l="en">English <span>EN</span></button>
+  </div>
+  <div class="foot"><span class="demo">دليل غير رسمي · Gayriresmi rehber · Unofficial guide</span></div>
+</section>
+
+<!-- Step 2: services -->
+<section id="list" class="hidden">
+  <header class="bar">
+    <div class="row">
+      <h2 id="lTitle"></h2>
+      <button class="icon-btn" id="lLang">🌐</button>
+    </div>
+    <div class="steps-ind"><i class="on"></i><i class="on"></i><i></i></div>
+  </header>
+  <div class="wrap">
+    <div class="intro" id="lIntro"></div>
+    <div class="grid" id="grid"></div>
+    <div class="src" id="lNote"></div>
+  </div>
+</section>
+
+<!-- Step 3: instructions -->
+<section id="detail" class="hidden">
+  <header class="bar">
+    <div class="row">
+      <button class="icon-btn" id="dBack"></button>
+      <h2 id="dTitle"></h2>
+    </div>
+    <div class="steps-ind"><i class="on"></i><i class="on"></i><i class="on"></i></div>
+  </header>
+  <div class="wrap"><div class="detail" id="dBody"></div></div>
+</section>
+
+<script>
+// Content taken from the official website of the Consulate General of Iraq in Istanbul
+// https://mofa.gov.iq/istanbul/?page_id=7639 (consular services) and each service page.
+// Arabic is a simplified restatement of the official text; Turkish and English are unofficial translations.
+// Section kinds: "docs" = checklist, "steps" = numbered, "fees" = table [label, value], "more" = collapsible, "info" = plain list.
+
+const BASE = "https://mofa.gov.iq/istanbul/?page_id=";
+const UP = "https://mofa.gov.iq/wp-content/uploads/sites/79/";
+const UP2 = "https://mofa.gov.iq/istanbul/wp-content/uploads/sites/79/";
+
+const UI = {
+  ar: { dir: "rtl", name: "العربية",
+    consulate: "القنصلية العامة لجمهورية العراق في إسطنبول",
+    title: "دليل المعاملات القنصلية", welcome: "اختر لغتك",
+    choose: "اختر نوع المعاملة", back: "رجوع", home: "المعاملات",
+    docs: "ماذا تُحضر معك", steps: "الخطوات", fees: "الرسوم", more: "حالات خاصة",
+    forms: "الاستمارات", source: "المصدر الرسمي", demo: "نموذج تجريبي",
+    note: "دليل إرشادي غير رسمي، ليس صادراً عن القنصلية. المعلومات منقولة من موقعها الرسمي، وعند أي اختلاف يُعتمد الموقع الرسمي.",
+    ready: "جهّزت", of: "من", tick: "اضغط على كل مستمسك عند تجهيزه" },
+  tr: { dir: "ltr", name: "Türkçe",
+    consulate: "Irak Cumhuriyeti İstanbul Başkonsolosluğu",
+    title: "Konsolosluk İşlemleri Rehberi", welcome: "Dilinizi seçin",
+    choose: "İşlem türünü seçin", back: "Geri", home: "İşlemler",
+    docs: "Yanınızda getirmeniz gerekenler", steps: "Adımlar", fees: "Ücretler", more: "Özel durumlar",
+    forms: "Formlar", source: "Resmi kaynak", demo: "Deneme sürümü",
+    note: "Gayriresmi bir rehberdir, konsolosluk tarafından yayımlanmamıştır. Bilgiler konsolosluğun resmi sitesinden alınmış ve gayriresmi olarak çevrilmiştir; farklılık durumunda resmi site esastır.",
+    ready: "Hazır", of: "/", tick: "Hazırladığınız her belgeye dokunun" },
+  en: { dir: "ltr", name: "English",
+    consulate: "Consulate General of the Republic of Iraq in Istanbul",
+    title: "Consular Services Guide", welcome: "Choose your language",
+    choose: "Choose a service", back: "Back", home: "Services",
+    docs: "What to bring", steps: "Steps", fees: "Fees", more: "Special cases",
+    forms: "Forms", source: "Official source", demo: "Prototype",
+    note: "An unofficial guide, not published by the consulate. Information is taken from its official website and translated unofficially; where they differ, the official website prevails.",
+    ready: "Ready", of: "of", tick: "Tap each document once you have it" }
+};
+
+const SERVICES = [
+ { id: "passport", icon: "🛂", page: 7598,
+   links: [{ ar: "استمارة جواز فئة A (إلكترونية)", tr: "A sınıfı pasaport formu (online)", en: "Category A passport form (online)", url: "https://eservice.iraqinationality.gov.iq/pssservice_ara/start.swe" }],
+   forms: [["إلغاء معاملة جواز", UP + "2023/04/الغاء-معاملة-جواز.pdf"], ["تغيير خطأ بالجواز", UP + "2023/04/تغيير-خطأ-بالجواز.pdf"], ["عدم ممانعة", UP + "2023/04/عدم-ممانعة.pdf"], ["محضر فقدان", UP + "2023/04/محضر-فقدان-1.pdf"]],
+   ar: { t: "جواز السفر", d: "إصدار أول مرة، تجديد، بدل فاقد أو تالف",
+     s: [
+      ["docs", ["هوية الأحوال المدنية الأصلية (لا يزيد عمرها على 15 سنة) أو البطاقة الوطنية الموحدة الأصلية", "شهادة الجنسية الأصلية", "جواز السفر الأصلي (إن وُجد)", "صورة قيد إلكترونية (لا تحتاج تصديق الخارجية)", "صورتان شخصيتان بخلفية بيضاء", "نسخ ملونة من كل المستمسكات أعلاه"]],
+      ["steps", ["املأ استمارة جواز فئة (A) إلكترونياً من الرابط أدناه", "احضر بنفسك إلى القنصلية لأخذ البصمة والصورة"]],
+      ["fees", [["إصدار أول مرة", "20$"], ["تجديد جواز منتهٍ (أو باقٍ عليه أقل من سنة)", "20$"], ["جواز امتلأت صفحاته", "20$"], ["تصحيح خطأ في جواز صادر", "20$"], ["تجديد حسب الرغبة", "190$"], ["بدل تالف", "232$"], ["بدل فاقد", "232$"]]],
+      ["more", ["إذا تعذّر أحد المستمسكات: صورة قيد 57 مترجمة ومصدقة من وزارة الخارجية، لا يتجاوز عمرها 6 أشهر", "تحت 18 سنة بلا شهادة جنسية: تُعتمد شهادة جنسية الأب", "القاصرون (تحت 18): يحضر الأب شخصياً، أو وكالة خاصة من العراق أو إحدى بعثاتنا، أو عدم ممانعة من الأب صادرة من مكتب الشؤون الخارجية في مديرية الجوازات", "وفاة الأب: حجة وصاية مصدقة من وزارة الخارجية", "طلاق الوالدين: حجة حضانة وحكم قضائي مصدقان، يُذكر فيهما إصدار وتجديد واستلام جوازات القاصرين", "الجواز المفقود: إعلان في صحيفة تركية برقم الجواز والاسم + بلاغ مركز الشرطة مترجم ومصدق من النوتر والوالي", "الجواز التالف: أرفق الجواز التالف مع المعاملة", "امتلاء الصفحات: نسخة ملونة لجميع صفحات الجواز", "ذوو الاحتياجات الخاصة فوق 18 سنة: حجة حجر وقيمومة مصدقة من وزارة الخارجية"]]
+     ] },
+   tr: { t: "Pasaport", d: "İlk kez, yenileme, kayıp veya hasarlı pasaport",
+     s: [
+      ["docs", ["Asıl nüfus cüzdanı (en fazla 15 yıllık) veya asıl birleşik ulusal kimlik kartı", "Asıl Irak vatandaşlık belgesi", "Asıl pasaport (varsa)", "Elektronik nüfus kayıt örneği (Dışişleri onayı gerekmez)", "Beyaz arka planlı 2 fotoğraf", "Yukarıdaki tüm belgelerin renkli fotokopisi"]],
+      ["steps", ["A sınıfı pasaport formunu aşağıdaki linkten online doldurun", "Parmak izi ve fotoğraf için konsolosluğa şahsen gelin"]],
+      ["fees", [["İlk kez", "20$"], ["Süresi dolan (veya 1 yıldan az kalan) pasaport yenileme", "20$"], ["Sayfaları dolan pasaport", "20$"], ["Verilen pasaporttaki hata düzeltme", "20$"], ["İsteğe bağlı yenileme", "190$"], ["Hasarlı pasaport yerine", "232$"], ["Kayıp pasaport yerine", "232$"]]],
+      ["more", ["Belgelerden biri yoksa: Dışişleri onaylı, tercümeli, en fazla 6 aylık 57 numaralı kayıt örneği", "18 yaş altı ve vatandaşlık belgesi yoksa: babanın vatandaşlık belgesi kabul edilir", "Reşit olmayanlar: baba şahsen gelir; ya da Irak'tan/misyonlarımızdan özel vekaletname veya pasaport müdürlüğünden babanın muvafakatnamesi", "Baba vefat etmişse: Dışişleri onaylı vasilik belgesi", "Boşanma: pasaport işlemlerini belirten, onaylı velayet belgesi ve mahkeme kararı", "Kayıp pasaport: pasaport no. ve isimle Türk gazetesine ilan + noter ve valilik onaylı tercümeli karakol tutanağı", "Hasarlı pasaport: hasarlı pasaportu başvuruya ekleyin", "Sayfalar dolduysa: tüm sayfaların renkli fotokopisi", "18 yaş üstü engelliler: Dışişleri onaylı kısıtlılık ve vesayet kararı"]]
+     ] },
+   en: { t: "Passport", d: "First issue, renewal, lost or damaged",
+     s: [
+      ["docs", ["Original civil ID (issued within 15 years) or original unified national card", "Original Iraqi nationality certificate", "Original passport (if any)", "Electronic civil registry extract (no MFA certification needed)", "2 photos with white background", "Color copies of all the documents above"]],
+      ["steps", ["Fill in the Category A passport form online (link below)", "Come to the consulate in person for fingerprints and photo"]],
+      ["fees", [["First issue", "$20"], ["Renewal of expired passport (or less than 1 year left)", "$20"], ["Passport with full pages", "$20"], ["Correcting an error in an issued passport", "$20"], ["Renewal by choice", "$190"], ["Replacing a damaged passport", "$232"], ["Replacing a lost passport", "$232"]]],
+      ["more", ["If a document is missing: registry extract 57, translated and MFA-certified, no older than 6 months", "Under 18 without a nationality certificate: the father's certificate is accepted", "Minors (under 18): the father attends in person, or a special power of attorney from Iraq or one of our missions, or the father's no-objection from the passports directorate", "Father deceased: guardianship deed certified by the MFA", "Divorced parents: certified custody deed and court ruling mentioning the children's passports", "Lost passport: ad in a Turkish newspaper with passport number and name + police report translated and certified by notary and governorate", "Damaged passport: bring the damaged passport", "Full pages: color copies of all passport pages", "Persons with disabilities over 18: interdiction and guardianship deed certified by the MFA"]]
+     ] } },
+
+ { id: "laissez", icon: "📄", page: 7594,
+   forms: [["جواز مرور دخول غير شرعي", UP + "2023/04/جواز-مرور-دخول-غير-شرعي.pdf"]],
+   ar: { t: "جواز المرور", d: "وثيقة سفر مؤقتة للعودة إلى العراق",
+     s: [
+      ["info", ["يُسلَّم جواز المرور بعد حجز تذكرة سفر على الخطوط الجوية العراقية", "3 صور شخصية مطلوبة في جميع الحالات"]],
+      ["fees", [["جميع أنواع جواز المرور", "3$"]]],
+      ["case", "فقدان الجواز", ["بلاغ مركز الشرطة مترجم ومصدق من النوتر ووالي إسطنبول", "إعلان في صحيفة تركية", "نسخ من المستمسكات الثبوتية", "3 صور شخصية"]],
+      ["case", "ولادة حديثة", ["مستمسكات الأب والأم", "بيان ولادة عراقي للطفل أو هوية الأحوال المدنية", "3 صور للطفل", "حضور الطفل إذا كان عمره فوق سنتين", "حضور الأب، أو وكالة مصدقة من الخارجية العراقية فيها موافقة ولي الأمر"]],
+      ["case", "جواز منتهي الصلاحية أو تالف", ["جواز السفر (الأصل + نسخة)", "هوية الأحوال المدنية وشهادة الجنسية (أو نسخ منها إن لم تتوفر)", "3 صور شخصية"]],
+      ["case", "دخول غير شرعي", ["هوية الأحوال المدنية وشهادة الجنسية الأصلية (أو واحدة منهما على الأقل، أو نسخة جواز عراقي)", "3 صور شخصية", "يُمنح بعد موافقة سفارتنا في أنقرة"]]
+     ] },
+   tr: { t: "Geçiş belgesi (Laissez-passer)", d: "Irak'a dönüş için geçici seyahat belgesi",
+     s: [
+      ["info", ["Geçiş belgesi, Irak Hava Yolları'ndan bilet alındıktan sonra teslim edilir", "Tüm durumlarda 3 fotoğraf gerekir"]],
+      ["fees", [["Tüm geçiş belgesi türleri", "3$"]]],
+      ["case", "Kayıp pasaport", ["Noter ve İstanbul Valiliği onaylı tercümeli karakol tutanağı", "Türk gazetesine ilan", "Kimlik belgelerinin fotokopileri", "3 fotoğraf"]],
+      ["case", "Yeni doğan", ["Anne ve babanın kimlik belgeleri", "Çocuğun Irak doğum belgesi veya nüfus cüzdanı", "Çocuğun 3 fotoğrafı", "2 yaşından büyükse çocuğun gelmesi", "Babanın gelmesi veya Irak Dışişleri onaylı, veli izni içeren vekaletname"]],
+      ["case", "Süresi dolmuş veya hasarlı pasaport", ["Pasaport (asıl + fotokopi)", "Nüfus cüzdanı ve vatandaşlık belgesi (yoksa fotokopileri)", "3 fotoğraf"]],
+      ["case", "Yasa dışı giriş", ["Asıl nüfus cüzdanı ve vatandaşlık belgesi (en az biri veya Irak pasaportu fotokopisi)", "3 fotoğraf", "Ankara Büyükelçiliğimizin onayından sonra verilir"]]
+     ] },
+   en: { t: "Laissez-passer", d: "Temporary travel document to return to Iraq",
+     s: [
+      ["info", ["The laissez-passer is handed over after booking a ticket on Iraqi Airways", "3 photos are required in all cases"]],
+      ["fees", [["All types of laissez-passer", "$3"]]],
+      ["case", "Lost passport", ["Police report translated and certified by notary and Istanbul Governorate", "Ad in a Turkish newspaper", "Copies of identity documents", "3 photos"]],
+      ["case", "Newborn", ["Parents' identity documents", "Child's Iraqi birth certificate or civil ID", "3 photos of the child", "Child attends if over 2 years old", "Father attends, or an MFA-certified power of attorney with the guardian's consent"]],
+      ["case", "Expired or damaged passport", ["Passport (original + copy)", "Civil ID and nationality certificate (or copies if unavailable)", "3 photos"]],
+      ["case", "Illegal entry", ["Original civil ID and nationality certificate (at least one, or a copy of an Iraqi passport)", "3 photos", "Issued after approval from our Embassy in Ankara"]]
+     ] } },
+
+ { id: "visa", icon: "🌍", page: 7608,
+   links: [{ ar: "التقديم على السمة الإلكترونية", tr: "Elektronik vize başvurusu", en: "Apply for an e-visa", url: "https://eservice.evisa.iq/index-rtl.html" }],
+   forms: [["استمارة VIZE FORM 222", UP2 + "2025/02/استمارة-VIZE-FORM-222.pdf"]],
+   ar: { t: "سمات الدخول (الفيزا)", d: "سمة الدخول إلى العراق للأجانب والعرب",
+     s: [
+      ["info", ["يمكن التقديم على السمة الإلكترونية عبر الرابط أدناه"]],
+      ["case", "أزواج العراقيين وأولادهم (أجانب وعرب)", ["هوية الإقامة", "عقد زواج مترجم إلى العربية ومصدق أصولياً", "هوية أو بيان ولادة لابن العراقي مصدق أصولياً", "نسخة ملونة من جواز السفر والمستمسكات العراقية للطرف العراقي", "فحص الأمراض المعدية والسارية مترجم ومصدق (للمشمولين من الأجانب والعرب)", "يقدّم الطرف العراقي الطلب بنفسه مع استمارة المعلومات (VIZE FORM 222) مملوءة بالطباعة", "تُدفع 50$ بوصل 37 أ بعد ورود الموافقة من العراق"]],
+      ["case", "من لديه دعوة رسمية من العراق", ["استمارة المعلومات مملوءة", "صورتان شخصيتان", "الجواز الأصلي مع نسخة ملونة", "فحص الأمراض المعدية والسارية مترجم ومصدق"]],
+      ["fees", [["زيارة اعتيادية", "50$"], ["زيارة العتبات المقدسة", "50$"], ["متعددة 3 أشهر", "100$"], ["متعددة 6 أشهر", "100$"], ["متعددة سنة", "150$"]]]
+     ] },
+   tr: { t: "Giriş vizesi", d: "Yabancılar ve Araplar için Irak vizesi",
+     s: [
+      ["info", ["Elektronik vizeye aşağıdaki linkten başvurulabilir"]],
+      ["case", "Irak vatandaşlarının eşleri ve çocukları", ["İkamet kartı", "Arapçaya tercüme edilmiş, onaylı evlilik belgesi", "Iraklının çocuğu için onaylı kimlik veya doğum belgesi", "Irak tarafının pasaportu ve Irak belgelerinin renkli fotokopisi", "Tercümeli ve onaylı bulaşıcı hastalık testi (kapsamdaki yabancılar ve Araplar)", "Başvuruyu Irak tarafı şahsen yapar; VIZE FORM 222 bilgisayarda doldurulur", "Irak'tan onay geldikten sonra 37 A makbuzuyla 50$ ödenir"]],
+      ["case", "Irak'tan resmi daveti olanlar", ["Doldurulmuş bilgi formu", "2 fotoğraf", "Asıl pasaport ve renkli fotokopisi", "Tercümeli ve onaylı bulaşıcı hastalık testi"]],
+      ["fees", [["Normal ziyaret", "50$"], ["Kutsal mekân ziyareti", "50$"], ["3 ay çoklu", "100$"], ["6 ay çoklu", "100$"], ["1 yıl çoklu", "150$"]]]
+     ] },
+   en: { t: "Entry visas", d: "Visas to Iraq for foreigners and Arabs",
+     s: [
+      ["info", ["You can apply for an e-visa using the link below"]],
+      ["case", "Spouses and children of Iraqis", ["Residence permit", "Marriage contract translated into Arabic and certified", "Certified ID or birth certificate of the Iraqi's child", "Color copy of the Iraqi party's passport and Iraqi documents", "Translated, certified infectious diseases test (applicable foreigners and Arabs)", "The Iraqi party applies in person with VIZE FORM 222, filled in typed", "$50 paid (receipt 37 A) after approval arrives from Iraq"]],
+      ["case", "Holders of an official invitation from Iraq", ["Completed information form", "2 photos", "Original passport and a color copy", "Translated, certified infectious diseases test"]],
+      ["fees", [["Regular visit", "$50"], ["Holy shrines visit", "$50"], ["3-month multiple", "$100"], ["6-month multiple", "$100"], ["1-year multiple", "$150"]]]
+     ] } },
+
+ { id: "poa", icon: "✍️", page: 7610,
+   forms: [["تعهد وكالة", UP + "2023/04/تعهد-وكالة.pdf"]],
+   ar: { t: "الوكالات", d: "عامة، خاصة، عقارية، مركبات، إلغاء وكالة",
+     s: [
+      ["docs", ["أصل شهادة الجنسية وهوية الأحوال المدنية (لا يزيد عمرها على 15 سنة) أو البطاقة الوطنية الموحدة النافذة", "جواز السفر العراقي النافذ", "نسخ ملونة لكل مستمسك", "نسخة ملونة من مستمسك للوكيل (أو هوية المحاماة للمحامي)", "هوية الإقامة التركية", "3 صور ملونة حديثة للموكِّل و3 للوكيل"]],
+      ["steps", ["املأ استمارة الوكالة من موقع القنصلية", "احضر بنفسك (الموكِّل) وبكامل إرادتك", "تُعطى لك نسخة لقراءتها وتدقيقها قبل الختم والتوقيع"]],
+      ["fees", [["وكالة عامة / عامة محامي / عامة عقارية", "30$"], ["وكالة خاصة / خاصة عقارية", "10$"], ["وكالة بيع وقيادة المركبات", "10$"], ["إقرار خطي لوكالة", "20$"], ["نسخة طبق الأصل عن وكالة", "5$"], ["إلغاء وكالة وإنذار وعزل وكيل", "1$"]]],
+      ["more", ["بيع عقار: أصل سند العقار (نموذج 25 حديث)", "المركبات: نسخة ملونة من سنوية المركبة", "إذا كان الموكِّل أحد الورثة: نسخة من القسّام الشرعي", "الوكالات ذات الطابع المالي: إقرار خطي (3 صور للموكِّل و3 للوكيل)", "إلغاء وكالة: نسختان من الوكالة ومن مستمسكات الطرفين + عنوان الوكيل الكامل ورقم هاتفه", "نسخة طبق الأصل: فقط لوكالة صادرة من قنصلية إسطنبول، مع نسخة ملونة منها", "الإقرار الخطي لوكالة صادرة من العراق أو بعثة أخرى: تتحقق القنصلية من صحة صدورها أولاً ثم تتصل بك", "القاصرون: حضور الأب أو من لديه وكالة حديثة أو قرار حضانة/وصاية مصدق", "ذوو الاحتياجات الخاصة فوق 18: حضورهم مع الوصي وقرار حجر وقيمومة مصدق"]]
+     ] },
+   tr: { t: "Vekaletnameler", d: "Genel, özel, gayrimenkul, araç, vekalet iptali",
+     s: [
+      ["docs", ["Asıl vatandaşlık belgesi ve nüfus cüzdanı (en fazla 15 yıllık) veya geçerli birleşik ulusal kimlik kartı", "Geçerli Irak pasaportu", "Her belgenin renkli fotokopisi", "Vekilin kimlik belgesinin renkli fotokopisi (avukat için baro kimliği)", "Türk ikamet kartı", "Vekalet veren için 3, vekil için 3 yeni renkli fotoğraf"]],
+      ["steps", ["Vekaletname formunu konsolosluk sitesinden doldurun", "Vekalet veren kişi kendi iradesiyle şahsen gelir", "Mühür ve imzadan önce okumanız için size bir nüsha verilir"]],
+      ["fees", [["Genel / avukata genel / gayrimenkul genel vekalet", "30$"], ["Özel / gayrimenkul özel vekalet", "10$"], ["Araç satış ve kullanma vekaleti", "10$"], ["Vekalet için yazılı beyan", "20$"], ["Vekaletnamenin aslı gibi örneği", "5$"], ["Vekalet iptali, ihtar ve vekilin azli", "1$"]]],
+      ["more", ["Gayrimenkul satışı: asıl tapu (yeni 25 numaralı form)", "Araçlar: ruhsatın renkli fotokopisi", "Vekalet veren mirasçıysa: veraset belgesi fotokopisi", "Mali nitelikli vekaletler: yazılı beyan (her iki taraf için 3 fotoğraf)", "Vekalet iptali: vekaletnamenin ve iki tarafın belgelerinin 2'şer fotokopisi + vekilin tam adresi ve telefonu", "Aslı gibi örnek: yalnızca İstanbul Konsolosluğunca verilen vekaletler için", "Irak'tan veya başka misyondan verilen vekalet için yazılı beyan: önce doğruluğu teyit edilir, sonra sizi ararız", "Reşit olmayanlar: baba veya güncel vekaletname ya da onaylı velayet/vasilik kararı olan kişi gelir", "18 yaş üstü engelliler: vasi ile birlikte gelir, onaylı vesayet kararı getirilir"]]
+     ] },
+   en: { t: "Powers of attorney", d: "General, special, real estate, vehicles, revocation",
+     s: [
+      ["docs", ["Original nationality certificate and civil ID (issued within 15 years) or valid unified national card", "Valid Iraqi passport", "Color copies of each document", "Color copy of an ID of the agent (or bar card for a lawyer)", "Turkish residence permit", "3 recent color photos of the principal and 3 of the agent"]],
+      ["steps", ["Fill in the power of attorney form from the consulate website", "The principal attends in person, of their own free will", "You receive a copy to read and check before it is stamped and signed"]],
+      ["fees", [["General / general for a lawyer / general real estate", "$30"], ["Special / special real estate", "$10"], ["Vehicle sale and driving", "$10"], ["Written acknowledgement of a power of attorney", "$20"], ["Certified true copy", "$5"], ["Revocation, notice and dismissal of agent", "$1"]]],
+      ["more", ["Selling property: original title deed (recent form 25)", "Vehicles: color copy of the vehicle registration", "If the principal is an heir: copy of the inheritance deed", "Financial powers of attorney: written acknowledgement (3 photos each)", "Revocation: 2 copies of the power of attorney and both parties' documents + agent's full address and phone", "True copy: only for powers of attorney issued by the Istanbul consulate", "Acknowledgement of one issued in Iraq or another mission: it is verified first, then we call you", "Minors: the father or a person with a recent power of attorney or certified custody/guardianship ruling attends", "Persons with disabilities over 18: attend with the guardian and a certified guardianship ruling"]]
+     ] } },
+
+ { id: "birth", icon: "👶", page: 7602,
+   forms: [["طلب إصدار بيان ولادة", UP + "2023/04/طلب-اصدار-بيان-ولادة.pdf"]],
+   ar: { t: "بيان الولادة", d: "تسجيل مولود جديد",
+     s: [
+      ["docs", ["المستمسكات الأصلية للأب والأم (هوية الأحوال أو البطاقة الوطنية + جواز السفر)", "أصل تقرير الولادة من المستشفى، مترجم للعربية من مترجم محلّف ومصدق من النوتر ووالي إسطنبول", "إثبات الزواج: الحالة الزوجية في هوية الأحوال أو الرقم العائلي في البطاقة الوطنية، أو عقد زواج محكمة مصدق من الخارجية العراقية"]],
+      ["steps", ["يحضر الأب، أو والد الأب، أو الزوجة أو العم بوكالة مصدقة من الأب"]],
+      ["fees", [["خلال 45 يوماً من الولادة", "15$"], ["بعد 45 يوماً (مع غرامة 9$)", "24$"]]],
+      ["more", ["يجب ألا تقل المدة بين الزواج والولادة عن 7 أشهر"]]
+     ] },
+   tr: { t: "Doğum kaydı", d: "Yeni doğan kaydı",
+     s: [
+      ["docs", ["Anne ve babanın asıl kimlik belgeleri (nüfus cüzdanı veya ulusal kimlik + pasaport)", "Hastaneden asıl doğum raporu; yeminli tercüman tarafından Arapçaya çevrilmiş, noter ve İstanbul Valiliği onaylı", "Evlilik kanıtı: nüfus cüzdanında medeni hal veya ulusal kimlikte aile numarası ya da Irak Dışişleri onaylı mahkeme evlilik belgesi"]],
+      ["steps", ["Baba, babanın babası veya babadan onaylı vekaletle eş ya da amca gelir"]],
+      ["fees", [["Doğumdan itibaren 45 gün içinde", "15$"], ["45 günden sonra (9$ ceza dahil)", "24$"]]],
+      ["more", ["Evlilik ile doğum arasında en az 7 ay olmalıdır"]]
+     ] },
+   en: { t: "Birth registration", d: "Registering a newborn",
+     s: [
+      ["docs", ["Parents' original documents (civil ID or national card + passport)", "Original hospital birth report, translated into Arabic by a sworn translator and certified by notary and Istanbul Governorate", "Proof of marriage: marital status on the civil ID, family number on the national card, or a court marriage contract certified by the Iraqi MFA"]],
+      ["steps", ["The father, the father's father, or the wife or uncle with a certified power of attorney from the father attends"]],
+      ["fees", [["Within 45 days of birth", "$15"], ["After 45 days (incl. $9 fine)", "$24"]]],
+      ["more", ["There must be at least 7 months between the marriage and the birth"]]
+     ] } },
+
+ { id: "death", icon: "🕊️", page: 7600,
+   forms: [["شهادة وفاة", UP + "2023/04/شهادة-وفاة-1.pdf"]],
+   ar: { t: "شهادة الوفاة", d: "تسجيل وفاة مواطن عراقي",
+     s: [
+      ["docs", ["المستمسكات الأصلية للمتوفى: هوية الأحوال المدنية + جواز السفر + شهادة الجنسية أو البطاقة الوطنية", "شهادة الوفاة من المستشفى مترجمة للعربية ومصدقة من النوتر ووالي إسطنبول، ومذكور فيها سبب الوفاة", "إجازة الدفن من البلدية (إذا دُفن في تركيا)"]],
+      ["steps", ["يحضر أحد أفراد عائلة المتوفى"]],
+      ["fees", [["عند الوفاة", "مجاناً"], ["بعد أكثر من 45 يوماً (غرامة)", "9$"]]],
+      ["more", ["لا تُنجز المعاملة إذا لم يُذكر سبب الوفاة في تقرير المستشفى", "نقل الجثمان إلى العراق يحتاج موافقة وزارة الخارجية / الدائرة القنصلية / دائرة الإحصاء الصحي"]]
+     ] },
+   tr: { t: "Ölüm belgesi", d: "Irak vatandaşının ölüm kaydı",
+     s: [
+      ["docs", ["Vefat edenin asıl belgeleri: nüfus cüzdanı + pasaport + vatandaşlık belgesi veya ulusal kimlik", "Hastaneden ölüm belgesi; Arapçaya tercümeli, noter ve İstanbul Valiliği onaylı, ölüm sebebi yazılı", "Belediyeden defin ruhsatı (Türkiye'de defnedildiyse)"]],
+      ["steps", ["Vefat edenin aile üyelerinden biri gelir"]],
+      ["fees", [["Vefat zamanında", "Ücretsiz"], ["45 günden sonra (ceza)", "9$"]]],
+      ["more", ["Hastane raporunda ölüm sebebi yazmıyorsa işlem yapılmaz", "Cenazenin Irak'a nakli için Dışişleri Bakanlığı / Konsolosluk Dairesi / Sağlık İstatistik Dairesi onayı gerekir"]]
+     ] },
+   en: { t: "Death certificate", d: "Registering the death of an Iraqi citizen",
+     s: [
+      ["docs", ["Original documents of the deceased: civil ID + passport + nationality certificate or national card", "Hospital death certificate translated into Arabic, certified by notary and Istanbul Governorate, stating the cause of death", "Burial permit from the municipality (if buried in Turkey)"]],
+      ["steps", ["A family member of the deceased attends"]],
+      ["fees", [["At the time of death", "Free"], ["After more than 45 days (fine)", "$9"]]],
+      ["more", ["The application is not processed if the cause of death is not stated in the hospital report", "Transferring the body to Iraq requires approval from the MFA / Consular Department / Health Statistics Department"]]
+     ] } },
+
+ { id: "nationality", icon: "🪪", page: 7615,
+   ar: { t: "شهادة الجنسية العراقية", d: "أول مرة، بدل تالف أو فاقد، التخلي عن الجنسية",
+     s: [
+      ["docs", ["أصل هوية الأحوال المدنية + نسختان ملونتان", "أصل جواز السفر العراقي + نسختان ملونتان", "4 صور ملونة حديثة", "هوية الإقامة التركية", "شاهدان: رجلان عراقيان لا تربطهما قرابة بك، مع نسختين من مستمسكاتهما"]],
+      ["steps", ["احضر بنفسك مع الشاهدين", "يُدوِّن القنصل بصمة إبهامك الأيسر وبصمة الشاهدين على الاستمارة", "تستلم ظرفاً مغلقاً معنوناً إلى مديرية الجنسية العامة", "أرسل الظرف باليد إلى وكيلك في العراق (يلزم توكيل شخص في العراق بوكالة خاصة)"]],
+      ["fees", [["أول مرة", "2$"], ["بدل تالف", "10$"], ["بدل فاقد", "14$"]]],
+      ["more", ["أول مرة: نسختان من هوية الأحوال وشهادة الجنسية للأب والأم", "بدل تالف: أصل الشهادة التالفة + نسختان", "بدل فاقد: نسختان من الشهادة المفقودة", "بدل تالف أو فاقد: نسختان من هوية وشهادة جنسية الأب أو الأخ أو العم أو الأخت غير المتزوجة", "القاصرون: حضور الأب أو من لديه وكالة حديثة أو قرار حضانة/وصاية مصدق", "ذوو الاحتياجات الخاصة فوق 18: حضورهم مع الوصي وقرار حجر وقيمومة مصدق", "التخلي عن الجنسية: حضور شخصي + أصل الهوية وشهادة الجنسية والجواز النافذ + نسخ من مستمسكات أحد الأقارب + ملء استمارات الطلب والتعهد والإقرار"]]
+     ] },
+   tr: { t: "Irak vatandaşlık belgesi", d: "İlk kez, hasarlı veya kayıp yerine, vatandaşlıktan çıkış",
+     s: [
+      ["docs", ["Asıl nüfus cüzdanı + 2 renkli fotokopi", "Asıl Irak pasaportu + 2 renkli fotokopi", "4 yeni renkli fotoğraf", "Türk ikamet kartı", "2 tanık: sizinle akrabalığı olmayan Iraklı 2 erkek ve kimliklerinin 2'şer fotokopisi"]],
+      ["steps", ["Tanıklarla birlikte şahsen gelin", "Konsolos sizin ve tanıkların sol başparmak izini forma alır", "Vatandaşlık Genel Müdürlüğüne hitaben kapalı bir zarf alırsınız", "Zarfı Irak'taki vekilinize elden gönderin (Irak'ta özel vekaletle bir kişi yetkilendirilmelidir)"]],
+      ["fees", [["İlk kez", "2$"], ["Hasarlı yerine", "10$"], ["Kayıp yerine", "14$"]]],
+      ["more", ["İlk kez: anne ve babanın nüfus cüzdanı ve vatandaşlık belgesinin 2'şer fotokopisi", "Hasarlı yerine: hasarlı belgenin aslı + 2 fotokopi", "Kayıp yerine: kayıp belgenin 2 fotokopisi", "Hasarlı/kayıp: baba, kardeş, amca veya bekar kız kardeşin kimlik ve vatandaşlık belgesinin 2'şer fotokopisi", "Reşit olmayanlar: baba veya güncel vekaletname ya da onaylı velayet/vasilik kararı olan kişi gelir", "18 yaş üstü engelliler: vasi ve onaylı vesayet kararı ile gelir", "Vatandaşlıktan çıkış: şahsen başvuru + asıl kimlik, vatandaşlık belgesi ve geçerli pasaport + bir yakının belgelerinin fotokopisi + başvuru, taahhüt ve beyan formları"]]
+     ] },
+   en: { t: "Iraqi nationality certificate", d: "First issue, replacement, renunciation",
+     s: [
+      ["docs", ["Original civil ID + 2 color copies", "Original Iraqi passport + 2 color copies", "4 recent color photos", "Turkish residence permit", "2 witnesses: Iraqi men not related to you, with 2 copies of their documents"]],
+      ["steps", ["Attend in person with the witnesses", "The consul records your left thumbprint and the witnesses' on the form", "You receive a sealed envelope addressed to the General Nationality Directorate", "Send the envelope by hand to your agent in Iraq (a special power of attorney is required)"]],
+      ["fees", [["First issue", "$2"], ["Replacing a damaged certificate", "$10"], ["Replacing a lost certificate", "$14"]]],
+      ["more", ["First issue: 2 copies of both parents' civil IDs and nationality certificates", "Damaged: original damaged certificate + 2 copies", "Lost: 2 copies of the lost certificate", "Damaged or lost: 2 copies of the civil ID and certificate of the father, brother, uncle or unmarried sister", "Minors: the father or a person with a recent power of attorney or certified custody/guardianship ruling attends", "Persons with disabilities over 18: attend with the guardian and a certified guardianship ruling", "Renunciation: in person + original civil ID, nationality certificate and valid passport + copies of a relative's documents + application, undertaking and declaration forms"]]
+     ] } },
+
+ { id: "life", icon: "💚", page: 7612,
+   forms: [["شهادة حياة", UP + "2023/04/شهادة-حياة.pdf"]],
+   ar: { t: "شهادة الحياة", d: "اعتيادية، لغرض التقاعد، للقاصرين",
+     s: [
+      ["docs", ["أصل شهادة الجنسية وهوية الأحوال (لا يزيد عمرها على 15 سنة) أو البطاقة الوطنية النافذة", "جواز السفر العراقي النافذ", "نسخ ملونة لكل مستمسك", "صورتان ملونتان حديثتان", "هوية الإقامة التركية"]],
+      ["steps", ["املأ استمارة شهادة الحياة من موقع القنصلية واكتب فيها اسم الوكيل", "احضر بنفسك", "تُعطى لك نسخة لتدقيقها قبل الختم والتوقيع"]],
+      ["fees", [["شهادة الحياة", "20$"]]],
+      ["more", ["لغرض التقاعد: هوية التقاعد", "المرضى وكبار السن ومن يتعذر حضوره: يُرسل المستمسكات مع أحد ذويه، ويتصل القنصل به (فيديو)، ثم تُعاد المعاملة بالبصمة والتوقيع خلال 72 ساعة", "حديثو الولادة بلا مستمسكات: أصل بيان الولادة مصدق من الخارجية العراقية", "القاصرون: حضور الأب أو من لديه وكالة حديثة أو قرار حضانة/وصاية، أو عدم ممانعة حديثة", "ذوو الاحتياجات الخاصة: حضور الوصي مع قرار حجر وقيمومة مصدق"]]
+     ] },
+   tr: { t: "Hayat belgesi", d: "Normal, emeklilik için, reşit olmayanlar için",
+     s: [
+      ["docs", ["Asıl vatandaşlık belgesi ve nüfus cüzdanı (en fazla 15 yıllık) veya geçerli ulusal kimlik", "Geçerli Irak pasaportu", "Her belgenin renkli fotokopisi", "2 yeni renkli fotoğraf", "Türk ikamet kartı"]],
+      ["steps", ["Hayat belgesi formunu konsolosluk sitesinden doldurun ve vekilin adını yazın", "Şahsen gelin", "Mühür ve imzadan önce kontrol etmeniz için bir nüsha verilir"]],
+      ["fees", [["Hayat belgesi", "20$"]]],
+      ["more", ["Emeklilik için: emekli kimliği", "Hastalar, yaşlılar ve gelemeyenler: belgeler bir yakınıyla gönderilir, konsolos görüntülü arar, işlem parmak izi ve imzayla 72 saat içinde geri getirilir", "Belgesi olmayan yeni doğanlar: Irak Dışişleri onaylı asıl doğum belgesi", "Reşit olmayanlar: baba veya güncel vekaletname ya da velayet/vasilik kararı olan kişi veya güncel muvafakatname", "Engelliler: vasi, onaylı vesayet kararı ile gelir"]]
+     ] },
+   en: { t: "Life certificate", d: "Regular, for pension, for minors",
+     s: [
+      ["docs", ["Original nationality certificate and civil ID (issued within 15 years) or valid national card", "Valid Iraqi passport", "Color copies of each document", "2 recent color photos", "Turkish residence permit"]],
+      ["steps", ["Fill in the life certificate form from the consulate website and write the agent's name on it", "Attend in person", "You receive a copy to check before it is stamped and signed"]],
+      ["fees", [["Life certificate", "$20"]]],
+      ["more", ["For pension: pension ID", "Patients, the elderly and those unable to attend: documents are sent with a relative, the consul makes a video call, and the paper is returned with fingerprint and signature within 72 hours", "Newborns without documents: original birth certificate certified by the Iraqi MFA", "Minors: the father, a person with a recent power of attorney or custody/guardianship ruling, or a recent no-objection", "Persons with disabilities: the guardian attends with a certified guardianship ruling"]]
+     ] } },
+
+ { id: "legal", icon: "🖋️", page: 7604,
+   ar: { t: "التصديقات", d: "تصديق الوثائق العراقية والتركية ووثائق الشركات",
+     s: [
+      ["case", "تصديق وثائق الأفراد", ["يحضر صاحب العلاقة أو من ينوب عنه بوكالة مصدقة", "الوثائق العراقية: الأصل، مصدقة من وزارة الخارجية أو أحد مكاتبها في المحافظات", "الوثائق التركية: مترجمة إلى العربية ومصدقة من النوتر ووالي إسطنبول", "ملء استمارة التصديق"]],
+      ["case", "تصديق وثائق الشركات", ["يحضر صاحب الشركة أو ممثلها بتخويل رسمي", "الوثائق مترجمة إلى العربية ومصدقة من النوتر ووالي إسطنبول", "مختومة من غرفة تجارة إسطنبول حصراً", "ما يثبت أن مقر الشركة ضمن الولايات التابعة للقنصلية", "ملء استمارة التصديق"]],
+      ["fees", [["تصديق وثيقة", "15$"], ["تصديق تحاليل الأمراض السارية", "25$"], ["تصديق طبق الأصل", "10$"], ["تصديق وثيقة شركة تجارية", "160$"]]],
+      ["more", ["لا تصدّق القنصلية الوثائق الدراسية التركية؛ تصديقها من الملحقية الثقافية في سفارة العراق بأنقرة"]]
+     ] },
+   tr: { t: "Tasdik işlemleri", d: "Irak ve Türk belgeleri, şirket belgeleri",
+     s: [
+      ["case", "Şahıs belgeleri", ["İlgili kişi veya onaylı vekaletle temsilcisi gelir", "Irak belgeleri: asıl, Dışişleri Bakanlığı veya il bürosu onaylı", "Türk belgeleri: Arapçaya tercümeli, noter ve İstanbul Valiliği onaylı", "Tasdik başvuru formu doldurulur"]],
+      ["case", "Şirket belgeleri", ["Şirket sahibi veya resmi yetkili temsilcisi gelir", "Belgeler Arapçaya tercümeli, noter ve İstanbul Valiliği onaylı", "Yalnızca İstanbul Ticaret Odası tarafından mühürlü", "Şirket merkezinin konsolosluk görev bölgesindeki illerde olduğuna dair belge", "Tasdik başvuru formu doldurulur"]],
+      ["fees", [["Belge tasdiki", "15$"], ["Bulaşıcı hastalık tahlili tasdiki", "25$"], ["Aslı gibidir tasdiki", "10$"], ["Ticari şirket belgesi tasdiki", "160$"]]],
+      ["more", ["Türk eğitim belgeleri konsoloslukta tasdik edilmez; Ankara'daki Irak Büyükelçiliği Kültür Ataşeliği yetkilidir"]]
+     ] },
+   en: { t: "Legalizations", d: "Iraqi, Turkish and company documents",
+     s: [
+      ["case", "Personal documents", ["The person concerned, or a representative with a certified power of attorney, attends", "Iraqi documents: original, certified by the MFA or one of its provincial offices", "Turkish documents: translated into Arabic and certified by notary and Istanbul Governorate", "Fill in the legalization form"]],
+      ["case", "Company documents", ["The owner or an officially authorized representative attends", "Documents translated into Arabic and certified by notary and Istanbul Governorate", "Stamped by the Istanbul Chamber of Commerce only", "Proof the company is based in a province within the consulate's jurisdiction", "Fill in the legalization form"]],
+      ["fees", [["Document legalization", "$15"], ["Infectious diseases test legalization", "$25"], ["True copy legalization", "$10"], ["Commercial company document", "$160"]]],
+      ["more", ["Turkish educational documents are not legalized here; this is done by the Cultural Attaché at the Iraqi Embassy in Ankara"]]
+     ] } },
+
+ { id: "confirm", icon: "📑", page: 7606,
+   forms: [["تأييد جواز قيد الإنجاز", UP2 + "2025/10/استمارة-تأييد-جواز-قيد-الانجاز.doc"], ["تأييد زوجية", UP2 + "2025/10/استمارة-تأييد-زوجية.doc"], ["تأييد عائلي", UP2 + "2025/10/استمارة-تأييد-عائلي.doc"], ["تأييد عزوبية", UP2 + "2025/10/استمارة-تأييد-عزوبية.doc"], ["تأييد معلومات شخصية (الجواز ID)", UP2 + "2025/10/استمارة-تأييد-معلومات-شخصية-الجواز-ID.doc"], ["تأييد موازنة جواز", UP2 + "2025/10/استمارة-تأييد-موازنة-جواز.doc"]],
+   ar: { t: "التأييدات", d: "عائلة، زوجية، حالة مدنية، موازنة جواز…",
+     s: [
+      ["info", ["تأييد العائلة (AİLE BELGESİ)", "تأييد الزوجية (EVLİLİK BELGESİ)", "تأييد الهوية العراقية (DOĞUM BELGESİ)", "تأييد الحالة المدنية (BEKARLIK BELGESİ)", "تأييد موازنة بين جوازين (PASAPORT DENKLİK BELGESİ)", "تأييد جواز قيد الإنجاز", "تأييدات الحصول على الجنسية التركية (عائلة وزوجية وهوية لكل أفراد العائلة)"]],
+      ["docs", ["جواز السفر العراقي (الأصل + نسخة ملونة)", "صورتان ملونتان لكل فرد", "عقد زواج مصدق من الخارجية العراقية (الأصل + نسخة)، أو البطاقة الوطنية بنفس الرقم العائلي أو هوية الأحوال للأب والأم"]],
+      ["fees", [["جميع أنواع التأييدات", "20$"], ["موازنة جواز عراقي مع جواز أجنبي", "127$"]]],
+      ["more", ["لا يُقبل الجواز الدبلوماسي أو جواز الخدمة", "وفاة الأب: حجة وصاية مصدقة من الخارجية العراقية", "الطلاق: قرار حضانة من محكمة عراقية مصدق من الخارجية", "غياب الأب: وكالة منه لغرض الإقامة مصدقة من الخارجية", "الحالة المدنية للتجنس أو الزواج: صورة قيد 1957 نافذة 6 أشهر ومصدقة", "موازنة جوازين عراقيين: الجديد (أصل) + القديم (نسخة ملونة)", "موازنة جواز عراقي وأجنبي: الجوازان أصليان"]]
+     ] },
+   tr: { t: "Teyit belgeleri", d: "Aile, evlilik, bekarlık, pasaport denklik…",
+     s: [
+      ["info", ["Aile belgesi", "Evlilik belgesi", "Irak kimliği teyidi (doğum belgesi)", "Bekarlık belgesi", "Pasaport denklik belgesi", "İşlem altındaki pasaport belgesi", "Türk vatandaşlığı için belgeler (tüm aile bireyleri için aile, evlilik ve kimlik)"]],
+      ["docs", ["Irak pasaportu (asıl + renkli fotokopi)", "Her kişi için 2 renkli fotoğraf", "Irak Dışişleri onaylı evlilik belgesi (asıl + fotokopi) veya aynı aile numaralı ulusal kimlik ya da anne-babanın nüfus cüzdanı"]],
+      ["fees", [["Tüm teyit belgeleri", "20$"], ["Irak ve yabancı pasaport denkliği", "127$"]]],
+      ["more", ["Diplomatik ve hizmet pasaportu kabul edilmez", "Baba vefat etmişse: Irak Dışişleri onaylı vasilik belgesi", "Boşanma: Irak mahkemesinden, Dışişleri onaylı velayet kararı", "Baba yoksa: ikamet amaçlı, Dışişleri onaylı babadan vekaletname", "Vatandaşlık veya evlilik için bekarlık belgesi: 6 ay geçerli, onaylı 1957 kayıt örneği", "İki Irak pasaportu denkliği: yeni pasaport (asıl) + eski (renkli fotokopi)", "Irak ve yabancı pasaport denkliği: her iki pasaportun aslı"]]
+     ] },
+   en: { t: "Confirmation letters", d: "Family, marriage, civil status, passport match…",
+     s: [
+      ["info", ["Family confirmation (AİLE BELGESİ)", "Marriage confirmation (EVLİLİK BELGESİ)", "Iraqi identity confirmation (DOĞUM BELGESİ)", "Civil status confirmation (BEKARLIK BELGESİ)", "Passport equivalence (PASAPORT DENKLİK BELGESİ)", "Passport in process", "Turkish citizenship confirmations (family, marriage and identity for all family members)"]],
+      ["docs", ["Iraqi passport (original + color copy)", "2 color photos per person", "Marriage contract certified by the Iraqi MFA (original + copy), or national cards with the same family number, or both parents' civil IDs"]],
+      ["fees", [["All confirmation letters", "$20"], ["Iraqi and foreign passport equivalence", "$127"]]],
+      ["more", ["Diplomatic and service passports are not accepted", "Father deceased: guardianship deed certified by the Iraqi MFA", "Divorce: custody ruling from an Iraqi court certified by the MFA", "Father absent: power of attorney from him for residence purposes, certified by the MFA", "Civil status for naturalization or marriage: 1957 registry extract valid 6 months and certified", "Two Iraqi passports: new one (original) + old one (color copy)", "Iraqi and foreign passport: both originals"]]
+     ] } },
+
+ { id: "record", icon: "⚖️", page: 7617,
+   forms: [["عدم المحكومية", UP + "2023/04/عدم-المحكومية.pdf"]],
+   ar: { t: "شهادة عدم المحكومية", d: "حسن السيرة والسلوك (دولية)",
+     s: [
+      ["docs", ["أصل شهادة الجنسية + نسختان ملونتان", "أصل هوية الأحوال المدنية + نسختان ملونتان", "أصل جواز السفر العراقي + نسختان ملونتان", "4 صور ملونة حديثة", "هوية الإقامة التركية"]],
+      ["steps", ["احضر بنفسك", "يُدوِّن القنصل بصمات أصابعك على الاستمارة", "تستلم ظرفاً مغلقاً معنوناً إلى مديرية تحقيق الأدلة الجنائية", "أرسل الظرف باليد إلى وكيلك في العراق (يلزم توكيل شخص في العراق بوكالة خاصة)"]],
+      ["fees", [["شهادة عدم المحكومية", "9$"]]],
+      ["more", ["القاصرون: حضور الأب أو من لديه وكالة حديثة أو قرار حضانة/وصاية مصدق", "ذوو الاحتياجات الخاصة فوق 18: حضورهم مع الوصي وقرار حجر وقيمومة مصدق"]]
+     ] },
+   tr: { t: "Adli sicil belgesi", d: "Uluslararası sabıka kaydı",
+     s: [
+      ["docs", ["Asıl vatandaşlık belgesi + 2 renkli fotokopi", "Asıl nüfus cüzdanı + 2 renkli fotokopi", "Asıl Irak pasaportu + 2 renkli fotokopi", "4 yeni renkli fotoğraf", "Türk ikamet kartı"]],
+      ["steps", ["Şahsen gelin", "Konsolos parmak izlerinizi forma alır", "Kriminal Delil Müdürlüğüne hitaben kapalı bir zarf alırsınız", "Zarfı Irak'taki vekilinize elden gönderin (özel vekaletle bir kişi yetkilendirilmelidir)"]],
+      ["fees", [["Adli sicil belgesi", "9$"]]],
+      ["more", ["Reşit olmayanlar: baba veya güncel vekaletname ya da onaylı velayet/vasilik kararı olan kişi gelir", "18 yaş üstü engelliler: vasi ve onaylı vesayet kararı ile gelir"]]
+     ] },
+   en: { t: "Criminal record certificate", d: "International police clearance",
+     s: [
+      ["docs", ["Original nationality certificate + 2 color copies", "Original civil ID + 2 color copies", "Original Iraqi passport + 2 color copies", "4 recent color photos", "Turkish residence permit"]],
+      ["steps", ["Attend in person", "The consul records your fingerprints on the form", "You receive a sealed envelope addressed to the Criminal Evidence Directorate", "Send the envelope by hand to your agent in Iraq (a special power of attorney is required)"]],
+      ["fees", [["Criminal record certificate", "$9"]]],
+      ["more", ["Minors: the father or a person with a recent power of attorney or certified custody/guardianship ruling attends", "Persons with disabilities over 18: attend with the guardian and a certified guardianship ruling"]]
+     ] } },
+
+ { id: "pension", icon: "🧾", page: 7619,
+   ar: { t: "التعهد الخطي للتقاعد", d: "تعهد لأغراض الراتب التقاعدي",
+     s: [
+      ["docs", ["أصل هوية الأحوال المدنية وشهادة الجنسية وجواز السفر العراقي (مع نسخة ملونة لكل منها)", "هوية التقاعد", "صورة ملونة حديثة", "هوية الإقامة التركية"]],
+      ["steps", ["املأ استمارة التعهد من موقع القنصلية", "احضر بنفسك", "تستلم رقم التعهد وتاريخه لمتابعته بعد إرساله إلى وزارة الخارجية / الدائرة القنصلية"]],
+      ["fees", [["التعهد الخطي", "مجاناً"]]],
+      ["more", ["القاصرون: حضور الأب أو من لديه وكالة حديثة أو قرار حضانة/وصاية، أو عدم ممانعة حديثة", "ذوو الاحتياجات الخاصة فوق 18: حضورهم مع الوصي وقرار وصاية أو قيمومة مصدق"]]
+     ] },
+   tr: { t: "Emeklilik taahhütnamesi", d: "Emekli maaşı için yazılı taahhüt",
+     s: [
+      ["docs", ["Asıl nüfus cüzdanı, vatandaşlık belgesi ve Irak pasaportu (her birinin renkli fotokopisi ile)", "Emekli kimliği", "Yeni renkli fotoğraf", "Türk ikamet kartı"]],
+      ["steps", ["Taahhütname formunu konsolosluk sitesinden doldurun", "Şahsen gelin", "Dışişleri Bakanlığına gönderildikten sonra takip için taahhüt numarası ve tarihi verilir"]],
+      ["fees", [["Taahhütname", "Ücretsiz"]]],
+      ["more", ["Reşit olmayanlar: baba veya güncel vekaletname ya da velayet/vasilik kararı olan kişi veya güncel muvafakatname", "18 yaş üstü engelliler: vasi ve onaylı vesayet kararı ile gelir"]]
+     ] },
+   en: { t: "Pension undertaking", d: "Written undertaking for pension purposes",
+     s: [
+      ["docs", ["Original civil ID, nationality certificate and Iraqi passport (with a color copy of each)", "Pension ID", "A recent color photo", "Turkish residence permit"]],
+      ["steps", ["Fill in the undertaking form from the consulate website", "Attend in person", "You receive the undertaking number and date to follow it up after it is sent to the MFA"]],
+      ["fees", [["Written undertaking", "Free"]]],
+      ["more", ["Minors: the father, a person with a recent power of attorney or custody/guardianship ruling, or a recent no-objection", "Persons with disabilities over 18: attend with the guardian and a certified guardianship ruling"]]
+     ] } },
+
+ { id: "judicial", icon: "🏛️", page: 7621,
+   ar: { t: "التبليغات القضائية واليمين وزيارة السجون", d: "تبليغ قضائي، تحليف يمين، زيارة سجين",
+     s: [
+      ["case", "التبليغات القضائية", ["حضور المُبلَّغ شخصياً", "جواز السفر العراقي (الأصل + نسخة ملونة)", "هوية الأحوال المدنية أو البطاقة الموحدة (الأصل + نسخة ملونة)", "تُعِدّ القنصلية كتاباً رسمياً للجهة الطالبة وتعطيك رقمه وتاريخه"]],
+      ["case", "تحليف اليمين", ["حضور الحالف شخصياً للقسم على القرآن الكريم", "جواز السفر العراقي (الأصل + نسخة ملونة)", "هوية الأحوال المدنية أو البطاقة الموحدة (الأصل + نسخة ملونة)", "تُعِدّ القنصلية كتاباً رسمياً للجهة الطالبة وتعطيك رقمه وتاريخه"]],
+      ["case", "زيارة السجون", ["طلب من ذوي السجين فيه كل المعلومات وعنوان السجن الكامل", "نسخة ملونة من جواز أو هوية السجين", "جواز وهوية مقدم الطلب (نسخ ملونة) + صورتان ملونتان", "تُعِدّ القنصلية كتاباً رسمياً باللغة التركية لغرض الزيارة"]]
+     ] },
+   tr: { t: "Tebligat, yemin ve cezaevi ziyareti", d: "Adli tebligat, yemin, mahkum ziyareti",
+     s: [
+      ["case", "Adli tebligat", ["Tebligat yapılacak kişi şahsen gelir", "Irak pasaportu (asıl + renkli fotokopi)", "Nüfus cüzdanı veya birleşik kimlik (asıl + renkli fotokopi)", "Talep eden makama resmi yazı hazırlanır; yazının sayısı ve tarihi size verilir"]],
+      ["case", "Yemin", ["Yemin edecek kişi Kur'an-ı Kerim üzerine yemin için şahsen gelir", "Irak pasaportu (asıl + renkli fotokopi)", "Nüfus cüzdanı veya birleşik kimlik (asıl + renkli fotokopi)", "Talep eden makama resmi yazı hazırlanır; sayısı ve tarihi size verilir"]],
+      ["case", "Cezaevi ziyareti", ["Yakınları tarafından tüm bilgileri ve cezaevinin tam adresini içeren dilekçe", "Mahkumun pasaport veya kimliğinin renkli fotokopisi", "Başvuranın pasaport ve kimliği (renkli fotokopi) + 2 renkli fotoğraf", "Ziyaret için Türkçe resmi yazı hazırlanır"]]
+     ] },
+   en: { t: "Judicial notices, oaths and prison visits", d: "Judicial notice, oath, visiting a prisoner",
+     s: [
+      ["case", "Judicial notices", ["The person being notified attends in person", "Iraqi passport (original + color copy)", "Civil ID or unified card (original + color copy)", "An official letter is prepared for the requesting authority; you get its number and date"]],
+      ["case", "Taking an oath", ["The person attends in person to swear on the Holy Quran", "Iraqi passport (original + color copy)", "Civil ID or unified card (original + color copy)", "An official letter is prepared for the requesting authority; you get its number and date"]],
+      ["case", "Prison visits", ["A request from the prisoner's relatives with all details and the prison's full address", "Color copy of the prisoner's passport or ID", "Applicant's passport and ID (color copies) + 2 color photos", "An official letter in Turkish is prepared for the visit"]]
+     ] } }
+];
+
+</script>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ticks = {}; // documents ticked per service, for this visit only
+
+function setLang(l){
+  document.documentElement.lang = l;
+  document.documentElement.dir = UI[l].dir;
+}
+
+function show(id){
+  ["lang","list","detail"].forEach(s => $(s).classList.toggle("hidden", s !== id));
+  window.scrollTo(0, 0);
+}
+
+function renderList(l){
+  const u = UI[l];
+  setLang(l);
+  document.title = u.title;
+  $("lTitle").textContent = u.title;
+  $("lLang").textContent = "🌐 " + u.name;
+  $("lIntro").textContent = u.choose;
+  $("lNote").textContent = u.note;
+  $("grid").innerHTML = SERVICES.map(s =>
+    `<button class="svc" data-id="${s.id}"><div class="ic">${s.icon}</div><b>${esc(s[l].t)}</b><span>${esc(s[l].d)}</span></button>`
+  ).join("");
+  $("grid").querySelectorAll(".svc").forEach(b => b.onclick = () => go(`#${l}-${b.dataset.id}`));
+  show("list");
+}
+
+function renderDetail(l, id){
+  const u = UI[l], s = SERVICES.find(x => x.id === id);
+  if (!s) return go(`#${l}`);
+  const c = s[l];
+  setLang(l);
+  document.title = c.t + " · " + u.title;
+  $("dTitle").textContent = c.t;
+  $("dBack").textContent = (u.dir === "rtl" ? "→ " : "← ") + u.back;
+  const key = l + id;
+  ticks[key] = ticks[key] || new Set();
+
+  let h = `<div class="lead"><div class="ic">${s.icon}</div><p>${esc(c.d)}</p></div>`;
+  let more = [];
+  for (const sec of c.s){
+    const kind = sec[0];
+    if (kind === "docs"){
+      h += `<div class="box"><h3>🧾 ${u.docs} <small id="cnt"></small></h3><div class="hint">${u.tick}</div><ul class="check">` +
+        sec[1].map((x,i) => `<li data-i="${i}" class="${ticks[key].has(i) ? "on" : ""}"><span class="bx"></span><span>${esc(x)}</span></li>`).join("") +
+        `</ul></div>`;
+    } else if (kind === "steps"){
+      h += `<div class="box"><h3>👣 ${u.steps}</h3><ol class="num">${sec[1].map(x => `<li>${esc(x)}</li>`).join("")}</ol></div>`;
+    } else if (kind === "fees"){
+      h += `<div class="box"><h3>💵 ${u.fees}</h3><table class="fees">${sec[1].map(([a,b]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join("")}</table></div>`;
+    } else if (kind === "info"){
+      h += `<div class="box info"><ul class="dot">${sec[1].map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>`;
+    } else if (kind === "case"){
+      h += `<div class="box"><h3>📌 ${esc(sec[1])}</h3><ul class="dot">${sec[2].map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>`;
+    } else if (kind === "more"){
+      more = sec[1];
+    }
+  }
+  if (more.length){
+    h += `<details class="box"><summary>⚠️ ${u.more} (${more.length})</summary><ul class="dot">${more.map(x => `<li>${esc(x)}</li>`).join("")}</ul></details>`;
+  }
+  for (const k of (s.links || [])){
+    h += `<a class="btn" href="${esc(k.url)}" target="_blank" rel="noopener">🔗 ${esc(k[l])}</a>`;
+  }
+  if (s.forms && s.forms.length){
+    h += `<div class="box forms"><h3>📂 ${u.forms}</h3>${s.forms.map(([n,url]) => `<a href="${esc(encodeURI(url))}" target="_blank" rel="noopener">${esc(n)}</a>`).join("")}</div>`;
+  }
+  const src = BASE + s.page;
+  h += `<div class="src">${u.source}: <a href="${src}" target="_blank" rel="noopener">${src.replace("https://","")}</a><br>${esc(u.note)}</div>`;
+  h += `<div class="bottom"><button id="toList">☰ ${u.home}</button></div>`;
+  $("dBody").innerHTML = h;
+
+  const items = $("dBody").querySelectorAll("ul.check li");
+  const upd = () => { if ($("cnt")) $("cnt").textContent = `${u.ready} ${ticks[key].size} ${u.of} ${items.length}`; };
+  items.forEach(li => li.onclick = () => {
+    const i = +li.dataset.i;
+    ticks[key].has(i) ? ticks[key].delete(i) : ticks[key].add(i);
+    li.classList.toggle("on");
+    upd();
+  });
+  upd();
+  $("dBack").onclick = () => go(`#${l}`);
+  $("toList").onclick = () => go(`#${l}`);
+  show("detail");
+}
+
+function go(hash){ location.hash = hash; }
+
+function route(){
+  const [l, id] = location.hash.slice(1).split("-");
+  if (!UI[l]) { setLang("ar"); document.title = "دليل المعاملات القنصلية"; return show("lang"); }
+  id ? renderDetail(l, id) : renderList(l);
+}
+
+document.querySelectorAll("#lang [data-l]").forEach(b => b.onclick = () => go(`#${b.dataset.l}`));
+$("lLang").onclick = () => go("#start");
+window.addEventListener("hashchange", route);
+route();
+</script>
+</body>
+</html>
